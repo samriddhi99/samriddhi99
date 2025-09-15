@@ -1,16 +1,20 @@
+# Hey 👋 I'm Samriddhi  
 
-<!--
-**samriddhi99/samriddhi99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like building things at the intersection of **AI, DevOps, and open-source**.  
+Some areas I’m really into right now:  
 
-Here are some ideas to get you started:
+- 🧩 **Natural Language Processing** — especially small language models and practical applications  
+- ⚡ **DevOps / DevSecOps** — CI/CD, automation, making infra safer and smarter  
+- 🧪 **Machine Learning Research** — curriculum learning, model efficiency, and low-resource settings  
+- 🎮 **Reinforcement Learning** — learning by trial, error, and reward  
+- 🎯 **Recommender Systems** — personalization, optimization, and scalable ML solutions    
+- 🛰️ **Computer Vision** — satellite imagery, real-world problem solving  
+- 🛠 **Open Source** — contributing, maintaining, and growing communities  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Outside of code, I enjoy:  
+- 🏔️ exploring new places
+- 🧶 crochet  
+- 🌍 learning languages    
 
-
+---
+✨ Always happy to collaborate on cool projects in AI, ML, or open source!  
