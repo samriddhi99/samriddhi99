@@ -1,4 +1,4 @@
-# Hey 👋 I'm Samriddhi  
+# Hi!! I'm Samriddhi  
 
 I like building things at the intersection of **AI, DevOps, and open-source**.  
 Some areas I’m really into right now:  
