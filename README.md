@@ -17,4 +17,10 @@ Outside of code, I enjoy:
 - 🌍 learning languages    
 
 ---
-✨ Always happy to collaborate on cool projects in AI, ML, or open source!  
+## Connect with me  
+- 📧 [samriddhisingh6079@gmail.com](mailto:samriddhisingh6079@gmail.com)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/samriddhi-singh-9322a425a/)  
+- 🖥️ [GitHub](https://github.com/samriddhi99)  
+---
+Always happy to collaborate on cool projects in AI, ML, or open source!  
+
