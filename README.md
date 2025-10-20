@@ -3,12 +3,11 @@
 I like building things at the intersection of **AI, DevOps, and open-source**.  
 Some areas I’m really into right now:  
 
-- 🧩 **Natural Language Processing** — especially small language models and practical applications  
+- 🧩 **NLP** — especially small language models and practical applications  
 - ⚡ **DevOps / DevSecOps** — CI/CD, automation, making infra safer and smarter  
 - 🧪 **Machine Learning Research** — curriculum learning, model efficiency, and low-resource settings  
 - 🎮 **Reinforcement Learning** — learning by trial, error, and reward  
-- 🎯 **Recommender Systems** — personalization, optimization, and scalable ML solutions    
-- 🛰️ **Computer Vision** — satellite imagery, real-world problem solving  
+- 🎯 **Recommendation Systems** — personalization, optimization, and scalable ML solutions    
 - 🛠 **Open Source** — contributing, maintaining, and growing communities  
 
 Outside of code, I enjoy:  
